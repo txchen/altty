@@ -1,5 +1,8 @@
 # Altty
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
 A lightweight window switcher for macOS. Switch windows, move and click the
 pointer with your keyboard, and control mouse scrolling from a native menu bar app.
 
@@ -104,3 +107,7 @@ To remove saved settings too, use `brew uninstall --zap --cask altty` instead.
 
 See the [development guide](Docs/development.md) for local builds, tests, signing,
 and the release workflow. Report problems through [GitHub Issues](https://github.com/txchen/altty/issues).
+
+## License
+
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`).
